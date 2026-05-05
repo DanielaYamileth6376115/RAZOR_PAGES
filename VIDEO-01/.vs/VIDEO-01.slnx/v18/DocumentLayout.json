@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 4\\RAZOR PAGES\\VIDEO-01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8DD97263-12C9-BCC4-EA3C-C5BFBCB390CD}|VIDEO-01\\VIDEO-01.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 4\\razor pages\\video-01\\video-01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DD97263-12C9-BCC4-EA3C-C5BFBCB390CD}|VIDEO-01\\VIDEO-01.csproj|solutionrelative:video-01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 4\\RAZOR PAGES\\VIDEO-01\\VIDEO-01\\Program.cs",
+              "RelativeDocumentMoniker": "VIDEO-01\\Program.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 4\\RAZOR PAGES\\VIDEO-01\\VIDEO-01\\Program.cs",
+              "RelativeToolTip": "VIDEO-01\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T04:52:35.116Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
